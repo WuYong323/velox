@@ -1,0 +1,25 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+build/
+cmake-build-*/
+
+# Checkpoints produced by examples
+*.vlx
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
